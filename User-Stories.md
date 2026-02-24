@@ -1,6 +1,5 @@
 ## User Story 1 – Quick Play
 
-**Story**  
 As a casual player, I want to start a match within a few seconds so that I can play during free time throughout my day.
 
 **Elaboration**  
@@ -21,8 +20,7 @@ The system should allow the player to move from the main menu into active gamepl
 4. Repeat the test on multiple attempts to confirm consistent load time
 
 ## User Story 2 – Rewards
-
-**Story**  
+ 
 As a player, I want to receive experience and in-game currency after each match so that I can progress within the game.
 
 **Elaboration**  
@@ -43,8 +41,7 @@ Players should always feel rewarded for completing matches. The system will calc
 4. Restart the game and verify the updated values are saved
 
 ## User Story 3 – Leaderboard
-
-**Story**  
+ 
 As a returning player, I want to view my past scores so that I can try to achieve higher scores and feel a sense of accomplishment.
 
 **Elaboration**  
@@ -63,8 +60,7 @@ The system should store player scores and display them in a leaderboard so playe
 4. Confirm the leaderboard updates when a new high score is achieved
 
 ## User Story 4 – Adjust Difficulty
-
-**Story**  
+ 
 As a new player, I want to adjust the difficulty so that I can learn the game and enjoy the experience at my own pace.
 
 **Elaboration**  
@@ -85,8 +81,7 @@ The system should provide multiple difficulty levels that affect gameplay challe
 4. Repeat with different difficulty levels and confirm changes
 
 ## User Story 5 – Progression / Upgrades
-
-**Story**  
+  
 As an experienced player, I want to upgrade my defenses so that I can try new strategies and achieve higher leaderboard rankings.
 
 **Elaboration**  
