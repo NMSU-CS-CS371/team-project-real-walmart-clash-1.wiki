@@ -1,4 +1,4 @@
-##What we want to achieve
+## What we want to achieve
 
 Our game is designed for players between the ages of 12–25 who often have short periods of free time throughout the day. Traditional RTS games require long matches and significant time commitment, which makes them difficult to play during short breaks.
 
