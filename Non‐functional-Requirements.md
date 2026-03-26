@@ -1,4 +1,4 @@
-## 1. Hardware and Software Requirements
+##  Hardware and Software Requirements
 
 - The game must run on a standard personal computer without needing high end hardware
 - The system should support common operating systems:
@@ -14,7 +14,7 @@
 
 ---
 
-## 2. Security
+##  Security
 
 - Player data such as scores, currency, and upgrades must be stored safely.
 - Saved data should not be easily corrupted during normal use.
@@ -24,7 +24,7 @@
 
 ---
 
-## 3. Performance
+##  Performance
 
 - The game should launch within a few seconds on standard hardware.
 - Matches should load quickly with minimal waiting time.
@@ -34,7 +34,7 @@
 
 ---
 
-## 4. Usability
+##  Usability
 
 - The user interface should be simple and easy to understand.
 - Players should be able to:
@@ -47,7 +47,7 @@
 
 ---
 
-## 5. Reliability
+##  Reliability
 
 - The game must consistently save player progress, including:
   - Currency
