@@ -8,7 +8,7 @@ The system should allow the player to move from the main menu into active gamepl
 **Constraints**
 - Match must load within a few seconds 
 - Player must have selected a difficulty before starting
-- try to load everything before the game starts
+- load all assets before the game starts
 
 **Effort Estimation**  
 5
