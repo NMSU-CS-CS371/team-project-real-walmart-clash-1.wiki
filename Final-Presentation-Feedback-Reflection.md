@@ -1,0 +1,5 @@
+During our presentation, one of the main pieces of feedback we received was that the art style did not feel fully cohesive. Some parts of the game looked like they came from different styles, which made the project feel less polished. To improve this, we found a proper asset pack that better matched our zombie city/isometric theme. This made the map, environment, and overall game visuals feel more unified.
+
+Another piece of feedback was that the game needed more turret variety. Since tower defense games depend on player choice and strategy, having limited turret options made the gameplay feel less complete. We improved this by adding more turret types, giving the player more options during each round.
+
+We also received feedback that the game needed more challenge and replayability. To address this, we added scaling difficulty so the game becomes harder as the player progresses. This made the game feel more fun, more challenging, and closer to the short but rewarding tower defense experience we wanted to create.
