@@ -39,6 +39,7 @@ Our product core is a fast, satisfying, and replayable tower defense experience 
 - [UML / Software Design](UML)
 - [Feedback Reflection](Feedback-Reflection)
 - [Credits](Credits)
+- [Verification and Validation]
 
 ## Project Summary
 
