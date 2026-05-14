@@ -1,5 +1,3 @@
-## Credits
-
 Some visual assets used in this project came from the following itch.io asset packs:
 
 - Zombie City HD Isometric Tileset by SmallScaleInt  
