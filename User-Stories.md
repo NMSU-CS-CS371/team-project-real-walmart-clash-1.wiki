@@ -1,104 +1,165 @@
+
 ## User Story 1 – Quick Play
 
-As a casual player, I want to start a match within a few seconds so that I can play during free time throughout my day.
+As a casual player, I want to start a match within a few seconds so that I can play during short free time throughout my day.
 
-**Elaboration**  
-The system should allow the player to move from the main menu into active gameplay with minimal steps and short loading time. This lets players get into a game quick when they have little time.
+### Status
+Implemented
 
-**Constraints**
-- Match must load within a few seconds 
-- Player must have selected a difficulty before starting
-- load all assets before the game starts
+### Elaboration
+The system should allow the player to move from the main menu into active gameplay with minimal steps and short loading time. This lets players quickly get into the game when they only have a short amount of time to play.
 
-**Effort Estimation**  
+### Constraints
+- The match should load within a few seconds.
+- The player should be able to start from the main menu.
+- Main assets should load before gameplay begins.
+- The process should not require too many menu steps.
+
+### Effort Estimation
 5
 
-**Acceptance Test**
-1. Launch the game 
-2. Select “Start” from the main menu  
-3. Verify gameplay begins within a few seconds  
-4. Repeat the test on multiple attempts to confirm consistent load time
+### Acceptance Test
+- Launch the game.
+- Select “Start” from the main menu.
+- Verify that the gameplay scene begins within a few seconds.
+- Repeat the test multiple times to confirm consistent load time.
+
+---
 
 ## User Story 2 – Rewards
- 
-As a player, I want to receive experience and in-game currency after each match so that I can progress within the game.
 
-**Elaboration**  
-Players should always feel rewarded for completing matches. The system will calculate rewards based on performance and display them on a screen.
+As a player, I want to receive a score or performance result after each match so that I can feel a sense of progress and achievement.
 
-**Constraints**
-- Rewards must be granted after every completed match
-- Rewards must scale based on player performance
-- Data must be saved to the player profile
+### Status
+Partially Implemented
 
-**Effort Estimation**  
+### Elaboration
+Players should feel rewarded after playing a match. The current version focuses more on score and leaderboard-style tracking instead of a full experience and currency system. A more complete reward system with experience, currency, and saved player progression would be future work.
+
+### Constraints
+- Score or performance should be shown or tracked after gameplay.
+- Rewards should be based on how well the player performs.
+- Full experience and currency rewards are future work.
+- Saving long-term player reward data is future work.
+
+### Effort Estimation
 3
 
-**Acceptance Test**
-1. Complete a match  
-2. Verify the results screen displays experience and currency earned  
-3. Confirm the rewards are added to the player’s total balance  
-4. Restart the game and verify the updated values are saved
+### Acceptance Test
+- Complete or play through a match.
+- Verify that the game tracks score or performance.
+- Check that the result gives the player a reason to try again.
+- Mark full experience, currency, and saved player profiles as future work.
+
+---
 
 ## User Story 3 – Leaderboard
- 
+
 As a returning player, I want to view my past scores so that I can try to achieve higher scores and feel a sense of accomplishment.
 
-**Elaboration**  
-The system should store player scores and display them in a leaderboard so players can track improvement and compete with others.
+### Status
+Partially Implemented
 
-**Constraints**
-- Scores must be saved after each match
-- Leaderboard must load in a reasonable time
-**Effort Estimation**  
+### Elaboration
+The system should store or display player scores so players can track improvement and compete for better results. The current version includes early leaderboard or score-tracking features, but a fully polished leaderboard system would be future work.
+
+### Constraints
+- Scores should be saved or tracked after matches.
+- The leaderboard should load in a reasonable amount of time.
+- The leaderboard should help motivate the player to improve.
+- A more complete leaderboard system is future work.
+
+### Effort Estimation
 4
 
-**Acceptance Test**
-1. Complete multiple matches with different scores  
-2. Open the leaderboard screen  
-3. Verify past scores are displayed correctly  
-4. Confirm the leaderboard updates when a new high score is achieved
+### Acceptance Test
+- Complete multiple matches with different scores.
+- Open the leaderboard screen.
+- Verify that scores or performance results are displayed.
+- Confirm that the leaderboard or score system updates when a better result is achieved.
+- Mark advanced leaderboard features as future work.
+
+---
 
 ## User Story 4 – Adjust Difficulty
- 
-As a new player, I want to adjust the difficulty so that I can learn the game and enjoy the experience at my own pace.
 
-**Elaboration**  
-The system should provide multiple difficulty levels that affect gameplay challenge, allowing new players to become familiar with the mechanics.
+As a player, I want the game to become more difficult over time so that the gameplay stays challenging and fun.
 
-**Constraints**
-- Difficulty must be selected before starting a match
-- Difficulty must affect enemy strength 
-- The selected difficulty must persist during the match
+### Status
+Implemented
 
-**Effort Estimation**  
+### Elaboration
+The system should increase the difficulty as the player progresses through the game. This helps prevent the gameplay from feeling too easy or repetitive and gives the player a reason to keep improving their strategy.
+
+### Constraints
+- Difficulty should increase as gameplay continues.
+- Difficulty should affect the challenge of the enemies or rounds.
+- The difficulty changes should make the game harder but still playable.
+- The difficulty system should support short-session gameplay.
+
+### Effort Estimation
 3
 
-**Acceptance Test**
-1. Select a difficulty level from the menu  
-2. Start a match  
-3. Verify gameplay reflects the selected difficulty  
-4. Repeat with different difficulty levels and confirm changes
+### Acceptance Test
+- Start a match.
+- Play through later rounds or longer gameplay.
+- Verify that the game becomes more difficult over time.
+- Confirm that the increased difficulty makes the game more challenging and replayable.
 
-## User Story 5 – Progression / Upgrades
-  
-As an experienced player, I want to upgrade my defenses so that I can try new strategies and achieve higher leaderboard rankings.
+---
 
-**Elaboration**  
-Players should be able to spend earned currency on upgrades that improve defensive capabilities and enable different play styles.
+## User Story 5 – Turret Variety
 
-**Constraints**
-- Upgrades must require in-game currency
-- Upgrade effects must apply during gameplay
-- Upgrade data must be saved to the player profile
+As a player, I want to use different turret options so that I can try different strategies during gameplay.
 
-**Effort Estimation**  
+### Status
+Implemented
+
+### Elaboration
+Tower defense games are more fun when the player has more than one defensive option. The game should include multiple turret options so the player can choose different ways to defend the map and stop enemies.
+
+### Constraints
+- The player should be able to place turrets on the battleground.
+- Turrets should attack enemies when they are in range.
+- Different turret options should give the player more variety.
+- Turrets should fit the visual style of the game.
+
+### Effort Estimation
 8
 
-**Acceptance Test**
-1. Earn currency from matches  
-2. Purchase a defensive upgrade  
-3. Start a new match  
-4. Verify the upgrade is active and affects gameplay  
-5. Restart the game and confirm the upgrade remains unlocked
+### Acceptance Test
+- Start a match.
+- Place turrets on the battleground.
+- Verify that turrets attack enemies when enemies enter range.
+- Test different turret options and confirm they add variety to gameplay.
 
+---
+
+## User Story 6 – Progression / Upgrades
+
+As an experienced player, I want to upgrade my defenses so that I can try new strategies and achieve higher scores.
+
+### Status
+Future Work
+
+### Elaboration
+A future version of the game could allow players to spend earned currency on upgrades that improve turret strength, range, or other defensive abilities. This would give players more long-term progression and more reasons to keep playing.
+
+This feature was part of the original project idea, but the final version focuses more on the core tower defense gameplay, turret placement, enemy movement, round-based gameplay, and scaling difficulty.
+
+### Constraints
+- Upgrades would require in-game currency.
+- Upgrade effects would need to apply during gameplay.
+- Upgrade data would need to be saved to the player profile.
+- This feature is not fully implemented in the current version.
+
+### Effort Estimation
+8
+
+### Acceptance Test
+Future acceptance test:
+- Earn currency from matches.
+- Purchase a defensive upgrade.
+- Start a new match.
+- Verify that the upgrade is active and affects gameplay.
+- Restart the game and confirm that the upgrade remains unlocked.
