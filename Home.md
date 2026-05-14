@@ -1,49 +1,51 @@
-Welcome to the team-project-real-walmart-clash-1 wiki!
-# End User Profile
+# Zombie Tower Defense
 
-## Primary User
-Our primary users are players between the ages of 12–25 who enjoy strategy and tower defense games such as Clash Royale, Bloons TD, Clash of Clans, and other RTS-style games.
+## Team Members
 
-They are familiar with quick-session gameplay and are comfortable playing on PC, with mobile support planned for the future.
+- Eduardo Arevalo
+- Keeshaul Martinez
+- Nathan Molina
+- Abdulhakim Abdulsalam
 
-## Play Context
-These players typically play while waiting between activities such as between classes, during short breaks, or when they have free time.
+## Project Introduction
 
-They prefer matches that last **5–7 minutes**, with a maximum of 10 minutes, so they can complete multiple runs in a short period of time.
+Zombie Tower Defense is a short-session tower defense game made in Godot. The player places turrets around a city-style battleground to stop waves of zombies from reaching their goal. The game is designed to be quick to learn, easy to replay, and fun for players who enjoy strategy and tower defense games.
 
-## Capabilities
-- Understand basic strategy and tower defense mechanics  
-- Able to learn simple and intuitive controls quickly  
-- Comfortable with short and repeatable gameplay loops  
-- Motivated by progression systems and high-score competition  
+Our goal is to create a fast tower defense experience that can be played during short breaks while still giving the player strategy, challenge, and replayability.
 
-## Pain Points
-Current games in this genre often:
-- Require long matches that do not fit into short breaks  
-- Have slow or grind-heavy progression  
-- Lose player engagement after extended play sessions  
-- Do not provide a satisfying experience in a short amount of time  
+## Current Project Status
 
-## Motivation
-The player’s main goals are:
-- To compete for high scores  
-- To be entertained during short waiting periods  
-- To play something fun and relaxing without a long time commitment  
-- To experience fast and rewarding progression  
+The current version of the project includes a playable battleground, enemy movement, turret placement, multiple turret types, round-based gameplay, scaling difficulty, game over functionality, and early score/leaderboard features.
 
-## Needs
-This player needs a game that delivers a **complete and rewarding strategy experience in under 10 minutes** and is engaging enough that they want to immediately start another round.
+After receiving presentation feedback, we improved the game by adding more cohesive asset packs that better fit the zombie city/isometric style. This helped make the map, enemies, turrets, and environment feel more unified. We also added more turret variety and scaling difficulty, which made the game feel more polished, challenging, and fun to replay.
 
-# Product Core
+## Target Users
 
-A fully satisfying and competitive tower defense / RTS experience designed specifically for short play sessions.
+Our primary users are players between the ages of 12–25 who enjoy strategy and tower defense games such as Clash Royale, Bloons TD, Clash of Clans, Bloons TD, and other RTS-style games.
 
-# Business Model
+These players usually play during short breaks, between classes, while waiting, or whenever they have free time. They prefer games that are easy to start and do not require a long time commitment.
 
-The game will follow a free-to-play model.
+## Product Core
 
-Monetization will come from:
-- Optional cosmetic items
-- Optional in-game currency that can also be earned through normal gameplay
+Our product core is a fast, satisfying, and replayable tower defense experience designed for short play sessions.
 
-Purchases will not provide any competitive advantage.
+## Documentation Navigation
+
+- [Problem Statement](Problem-Statement)
+- [User Stories](User-Stories)
+- [Domain Model](Domain-Model)
+- [Sprint](Sprint)
+- [Non-functional Requirements](Non-functional-Requirements)
+- [UML / Software Design](UML)
+- [Feedback Reflection](Feedback-Reflection)
+- [Credits](Credits)
+
+## Project Summary
+
+Zombie Tower Defense started as a basic Godot project with a menu and placeholder game scene. Over the course of the project, it developed into a playable tower defense game with a battleground, enemy spawning, turret placement, turret attacks, round-based gameplay, and difficulty scaling.
+
+The final version focuses on quick gameplay, simple controls, and replayability. The player can start a match quickly, place turrets, fight waves of zombies, and try to improve their score.
+
+## Credits
+
+Some outside asset packs were used to help create the visual style of the game. Full asset credits are listed on the [Credits](Credits) page.
