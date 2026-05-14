@@ -1,5 +1,3 @@
-# Credits
-
 ## Asset Packs Used
 
 - Zombie City HD Isometric Tileset by SmallScaleInt  
